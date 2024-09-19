@@ -1,4 +1,4 @@
-Welcome to the PROJET-1 wiki!
+# Welcome to the PROJET-1 wiki!
 <!DOCTYPE html>
 <html lang="ar">
 <head>
